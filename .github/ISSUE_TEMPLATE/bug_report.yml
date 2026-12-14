@@ -1,0 +1,53 @@
+name: Report a bug
+description: Tell us what went wrong and how we can reproduce it.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing AxonQuay. This report will be public. Remove personal details, private URLs, passwords, tokens and chat history. For private feedback, use TestFlight.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where did it happen?
+      options:
+        - Mac
+        - iPhone
+        - iPad
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Operating system and AxonQuay build
+      description: Include the OS version and the build number shown in TestFlight if you have them.
+  - type: dropdown
+    id: assistant
+    attributes:
+      label: Which assistant was involved?
+      options:
+        - No assistant
+        - ChatGPT
+        - Gemini
+        - Grok
+        - Muse
+        - Other or unsure
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Start with what you were trying to do. Use a public example page if you can.
+      placeholder: |
+        1. Open a public article.
+        2. Ask the assistant to find the references.
+        3. Select Use reply.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include how often this happens and whether you found a workaround.
+    validations:
+      required: true
