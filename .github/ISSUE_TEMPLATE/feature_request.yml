@@ -1,0 +1,37 @@
+name: Suggest a feature
+description: Describe a task you would like to make easier in AxonQuay.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your idea. This suggestion will be public. Please leave out personal details and private browsing content.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe a real task and where you get stuck today.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you like to happen?
+      description: An example of how you would use the feature is helpful.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where would this help?
+      multiple: true
+      options:
+        - Mac
+        - iPhone
+        - iPad
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you do this today?
+      description: If you switch to another app or browser, tell us which step prompts the switch.
